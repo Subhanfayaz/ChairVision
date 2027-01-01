@@ -1,0 +1,1 @@
+"""ChairVision API route package."""

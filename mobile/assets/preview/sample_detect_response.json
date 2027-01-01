@@ -1,0 +1,510 @@
+{
+  "success": true,
+  "request_id": "cb5713b8265e4e93a4f4403a3746242c",
+  "api_version": "v1",
+  "result": {
+    "total_chairs": 16,
+    "detections": [
+      {
+        "id": "chair_01",
+        "chair_number": 1,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.312215,
+        "bbox": {
+          "x1": 565.64,
+          "y1": 148.92,
+          "x2": 624.2,
+          "y2": 179.65,
+          "width": 58.56,
+          "height": 30.74,
+          "center_x": 594.92,
+          "center_y": 164.28
+        },
+        "normalized_bbox": {
+          "x1": 0.552379,
+          "y1": 0.258535,
+          "x2": 0.609567,
+          "y2": 0.311896,
+          "width": 0.057188,
+          "height": 0.053361,
+          "center_x": 0.580973,
+          "center_y": 0.285215
+        }
+      },
+      {
+        "id": "chair_02",
+        "chair_number": 2,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.794822,
+        "bbox": {
+          "x1": 172.56,
+          "y1": 214.5,
+          "x2": 297.72,
+          "y2": 272.58,
+          "width": 125.15,
+          "height": 58.09,
+          "center_x": 235.14,
+          "center_y": 243.54
+        },
+        "normalized_bbox": {
+          "x1": 0.168517,
+          "y1": 0.372391,
+          "x2": 0.290738,
+          "y2": 0.473238,
+          "width": 0.12222,
+          "height": 0.100846,
+          "center_x": 0.229628,
+          "center_y": 0.422815
+        }
+      },
+      {
+        "id": "chair_03",
+        "chair_number": 3,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.661731,
+        "bbox": {
+          "x1": 378.8,
+          "y1": 218.29,
+          "x2": 487.38,
+          "y2": 256.57,
+          "width": 108.57,
+          "height": 38.28,
+          "center_x": 433.09,
+          "center_y": 237.43
+        },
+        "normalized_bbox": {
+          "x1": 0.369925,
+          "y1": 0.378984,
+          "x2": 0.475953,
+          "y2": 0.445441,
+          "width": 0.106028,
+          "height": 0.066456,
+          "center_x": 0.422939,
+          "center_y": 0.412212
+        }
+      },
+      {
+        "id": "chair_04",
+        "chair_number": 4,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.697466,
+        "bbox": {
+          "x1": 536.54,
+          "y1": 211.8,
+          "x2": 620.44,
+          "y2": 243.25,
+          "width": 83.9,
+          "height": 31.45,
+          "center_x": 578.49,
+          "center_y": 227.53
+        },
+        "normalized_bbox": {
+          "x1": 0.523961,
+          "y1": 0.367717,
+          "x2": 0.605899,
+          "y2": 0.422313,
+          "width": 0.081938,
+          "height": 0.054596,
+          "center_x": 0.56493,
+          "center_y": 0.395015
+        }
+      },
+      {
+        "id": "chair_05",
+        "chair_number": 5,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.729623,
+        "bbox": {
+          "x1": 653.99,
+          "y1": 206.24,
+          "x2": 716.28,
+          "y2": 235.47,
+          "width": 62.3,
+          "height": 29.23,
+          "center_x": 685.14,
+          "center_y": 220.86
+        },
+        "normalized_bbox": {
+          "x1": 0.638658,
+          "y1": 0.358054,
+          "x2": 0.699496,
+          "y2": 0.408805,
+          "width": 0.060839,
+          "height": 0.050751,
+          "center_x": 0.669077,
+          "center_y": 0.383429
+        }
+      },
+      {
+        "id": "chair_06",
+        "chair_number": 6,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.342211,
+        "bbox": {
+          "x1": 697.77,
+          "y1": 193.1,
+          "x2": 745.71,
+          "y2": 208.04,
+          "width": 47.94,
+          "height": 14.93,
+          "center_x": 721.74,
+          "center_y": 200.57
+        },
+        "normalized_bbox": {
+          "x1": 0.681419,
+          "y1": 0.335247,
+          "x2": 0.728235,
+          "y2": 0.361176,
+          "width": 0.046816,
+          "height": 0.025928,
+          "center_x": 0.704827,
+          "center_y": 0.348212
+        }
+      },
+      {
+        "id": "chair_07",
+        "chair_number": 7,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.519575,
+        "bbox": {
+          "x1": 706.64,
+          "y1": 201.71,
+          "x2": 753.39,
+          "y2": 227.03,
+          "width": 46.75,
+          "height": 25.33,
+          "center_x": 730.02,
+          "center_y": 214.37
+        },
+        "normalized_bbox": {
+          "x1": 0.690077,
+          "y1": 0.350186,
+          "x2": 0.735734,
+          "y2": 0.394154,
+          "width": 0.045657,
+          "height": 0.043969,
+          "center_x": 0.712906,
+          "center_y": 0.37217
+        }
+      },
+      {
+        "id": "chair_08",
+        "chair_number": 8,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.559422,
+        "bbox": {
+          "x1": 775.63,
+          "y1": 191.69,
+          "x2": 813.01,
+          "y2": 218.66,
+          "width": 37.38,
+          "height": 26.97,
+          "center_x": 794.32,
+          "center_y": 205.18
+        },
+        "normalized_bbox": {
+          "x1": 0.757447,
+          "y1": 0.332796,
+          "x2": 0.793956,
+          "y2": 0.379618,
+          "width": 0.036508,
+          "height": 0.046821,
+          "center_x": 0.775702,
+          "center_y": 0.356207
+        }
+      },
+      {
+        "id": "chair_09",
+        "chair_number": 9,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.479576,
+        "bbox": {
+          "x1": 972.19,
+          "y1": 209.29,
+          "x2": 1019.68,
+          "y2": 241.24,
+          "width": 47.5,
+          "height": 31.95,
+          "center_x": 995.94,
+          "center_y": 225.27
+        },
+        "normalized_bbox": {
+          "x1": 0.949401,
+          "y1": 0.363355,
+          "x2": 0.995786,
+          "y2": 0.418825,
+          "width": 0.046385,
+          "height": 0.05547,
+          "center_x": 0.972593,
+          "center_y": 0.39109
+        }
+      },
+      {
+        "id": "chair_10",
+        "chair_number": 10,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.686424,
+        "bbox": {
+          "x1": 10.4,
+          "y1": 238.67,
+          "x2": 200.37,
+          "y2": 292.65,
+          "width": 189.97,
+          "height": 53.99,
+          "center_x": 105.39,
+          "center_y": 265.66
+        },
+        "normalized_bbox": {
+          "x1": 0.010157,
+          "y1": 0.414349,
+          "x2": 0.195678,
+          "y2": 0.508076,
+          "width": 0.185521,
+          "height": 0.093727,
+          "center_x": 0.102918,
+          "center_y": 0.461213
+        }
+      },
+      {
+        "id": "chair_11",
+        "chair_number": 11,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.870859,
+        "bbox": {
+          "x1": 648.57,
+          "y1": 232.18,
+          "x2": 766.57,
+          "y2": 346.28,
+          "width": 118.0,
+          "height": 114.09,
+          "center_x": 707.57,
+          "center_y": 289.23
+        },
+        "normalized_bbox": {
+          "x1": 0.633366,
+          "y1": 0.403092,
+          "x2": 0.748601,
+          "y2": 0.601172,
+          "width": 0.115235,
+          "height": 0.19808,
+          "center_x": 0.690983,
+          "center_y": 0.502132
+        }
+      },
+      {
+        "id": "chair_12",
+        "chair_number": 12,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.836237,
+        "bbox": {
+          "x1": 298.71,
+          "y1": 262.65,
+          "x2": 483.68,
+          "y2": 420.16,
+          "width": 184.97,
+          "height": 157.5,
+          "center_x": 391.19,
+          "center_y": 341.41
+        },
+        "normalized_bbox": {
+          "x1": 0.291707,
+          "y1": 0.455998,
+          "x2": 0.472343,
+          "y2": 0.729441,
+          "width": 0.180636,
+          "height": 0.273442,
+          "center_x": 0.382025,
+          "center_y": 0.592719
+        }
+      },
+      {
+        "id": "chair_13",
+        "chair_number": 13,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.86478,
+        "bbox": {
+          "x1": 480.07,
+          "y1": 236.73,
+          "x2": 611.89,
+          "y2": 378.79,
+          "width": 131.82,
+          "height": 142.06,
+          "center_x": 545.98,
+          "center_y": 307.76
+        },
+        "normalized_bbox": {
+          "x1": 0.46882,
+          "y1": 0.410993,
+          "x2": 0.597553,
+          "y2": 0.657623,
+          "width": 0.128733,
+          "height": 0.24663,
+          "center_x": 0.533187,
+          "center_y": 0.534308
+        }
+      },
+      {
+        "id": "chair_14",
+        "chair_number": 14,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.493351,
+        "bbox": {
+          "x1": 892.54,
+          "y1": 237.85,
+          "x2": 1023.59,
+          "y2": 400.1,
+          "width": 131.05,
+          "height": 162.25,
+          "center_x": 958.07,
+          "center_y": 318.97
+        },
+        "normalized_bbox": {
+          "x1": 0.871623,
+          "y1": 0.412929,
+          "x2": 0.999604,
+          "y2": 0.694614,
+          "width": 0.127981,
+          "height": 0.281685,
+          "center_x": 0.935614,
+          "center_y": 0.553771
+        }
+      },
+      {
+        "id": "chair_15",
+        "chair_number": 15,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.725173,
+        "bbox": {
+          "x1": 0.42,
+          "y1": 304.27,
+          "x2": 320.84,
+          "y2": 483.38,
+          "width": 320.42,
+          "height": 179.11,
+          "center_x": 160.63,
+          "center_y": 393.82
+        },
+        "normalized_bbox": {
+          "x1": 0.000415,
+          "y1": 0.528246,
+          "x2": 0.31332,
+          "y2": 0.839199,
+          "width": 0.312905,
+          "height": 0.310953,
+          "center_x": 0.156867,
+          "center_y": 0.683723
+        }
+      },
+      {
+        "id": "chair_16",
+        "chair_number": 16,
+        "class_id": 56,
+        "class_name": "chair",
+        "confidence": 0.653879,
+        "bbox": {
+          "x1": 739.04,
+          "y1": 390.23,
+          "x2": 1023.49,
+          "y2": 570.5,
+          "width": 284.44,
+          "height": 180.27,
+          "center_x": 881.26,
+          "center_y": 480.37
+        },
+        "normalized_bbox": {
+          "x1": 0.721722,
+          "y1": 0.677484,
+          "x2": 0.999497,
+          "y2": 0.990454,
+          "width": 0.277775,
+          "height": 0.312971,
+          "center_x": 0.86061,
+          "center_y": 0.833969
+        }
+      }
+    ],
+    "confidence_statistics": {
+      "minimum": 0.312215,
+      "maximum": 0.870859,
+      "mean": 0.639209
+    }
+  },
+  "processing": {
+    "requested_profile": "auto",
+    "selected_strategy": "global",
+    "inference_resolution": 960,
+    "tiled_inference": false,
+    "tiles_processed": 0,
+    "selection_reason": "AUTO escalated (1/1): moderate/dense scene (probe_count=15 >= 8, lum=107.6) -> global imgsz=960.",
+    "dip_mode": "adaptive",
+    "applied_algorithms": [
+      "adaptive_gamma",
+      "clahe_lab"
+    ],
+    "device": "mps",
+    "pre_fusion_count": 16,
+    "suppressed_duplicates_count": 0
+  },
+  "image_information": {
+    "original_width": 1024,
+    "original_height": 576,
+    "processed_width": 1024,
+    "processed_height": 576,
+    "exif_orientation": 1,
+    "annotated_includes_banner": true,
+    "coordinate_reference": "original_normalized_image"
+  },
+  "quality": {
+    "width": 1024,
+    "height": 576,
+    "megapixels": 0.589824,
+    "mean_luminance": 107.6117,
+    "brightness_class": "normal",
+    "clipped_dark_ratio": 0.000412,
+    "clipped_bright_ratio": 0.051824,
+    "exposure_class": "balanced",
+    "contrast_std": 56.3303,
+    "contrast_class": "normal",
+    "sharpness_laplacian_var": 627.8924,
+    "sharpness_class": "sharp",
+    "noise_sigma": 1.3141,
+    "noise_sigma_mad": 0.7413,
+    "impulse_noise_ratio": 2.9e-05,
+    "noise_class": "low",
+    "recommendations": [
+      "Image quality metrics are balanced; minimal enhancement recommended."
+    ]
+  },
+  "timings_ms": {
+    "validation": 1.5221,
+    "preprocessing": 32.0687,
+    "inference": 94.6464,
+    "fusion": 0.0,
+    "annotation": 1.0487,
+    "encoding": 1.2906,
+    "total": 184.893
+  },
+  "images": {
+    "annotated": null,
+    "enhanced": null,
+    "original": null,
+    "diagnostic_tiles": null,
+    "diagnostic_fusion": null
+  },
+  "warnings": []
+}

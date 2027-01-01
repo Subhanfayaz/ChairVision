@@ -1,0 +1,119 @@
+# ==============================================================================
+# ChairVision .gitignore
+# ==============================================================================
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+secrets/
+credentials*.json
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Machine Learning / YOLO Model Weights & Runs ---
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.mlmodel
+*.mlpackage
+weights/
+models/*.pt
+runs/
+ultralytics_cache/
+yolo*.pt
+
+# --- Downloaded External Test Photographs (redistribution rights) ---
+backend/test_images/classrooms/*
+!backend/test_images/classrooms/sources.json
+!backend/test_images/classrooms/ground_truth.json
+!backend/test_images/classrooms/.gitkeep
+backend/test_images/negative/*
+!backend/test_images/negative/sources.json
+!backend/test_images/negative/ground_truth.json
+!backend/test_images/negative/.gitkeep
+
+# --- Generated Images, Uploads & Results ---
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/results/*
+!backend/results/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+tmp/
+temp/
+*.log
+
+# --- Flutter / Dart ---
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/coverage/
+mobile/doc/api/
+mobile/android/local.properties
+mobile/android/.gradle/
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+mobile/android/key.properties
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/ios/Flutter/ephemeral/
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/Runner.xcworkspace/xcuserdata/
+mobile/ios/Runner.xcodeproj/xcuserdata/
+mobile/ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+mobile/macos/Pods/
+mobile/macos/Flutter/ephemeral/
+mobile/windows/flutter/ephemeral/
+mobile/linux/flutter/ephemeral/
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- macOS & OS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db

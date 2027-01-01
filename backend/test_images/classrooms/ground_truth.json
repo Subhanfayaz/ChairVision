@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-22T13:56:02.249603+00:00",
+  "matching_iou_threshold": 0.5,
+  "entries": [
+    {
+      "filename": "classroom_01.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_02.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_03.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_04.webp",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_05.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_06.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_07.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_08.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_10.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_11.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_12.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_13.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_14.jpg",
+      "actual_count": 2,
+      "verification_status": "verified",
+      "bounding_boxes": [],
+      "notes": "Independently verified from unannotated original: exactly 2 yellow plastic chair backs clearly visible behind table (no bboxes fabricated)."
+    },
+    {
+      "filename": "classroom_16.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_17.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_18.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_19.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    },
+    {
+      "filename": "classroom_20.jpg",
+      "actual_count": null,
+      "verification_status": "unverified",
+      "bounding_boxes": [],
+      "notes": "Initially unverified; ground-truth count must be independently verified rather than derived from model predictions."
+    }
+  ]
+}
